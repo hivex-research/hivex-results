@@ -19,6 +19,24 @@ This repository holds all result plots and the script to create such. Due to siz
 <br>
 <br>
 
+## TorchRL Baselines: IPPO, MAPPO, HAPPO and QMIX
+
+The second baseline of the paper trains four multi-agent algorithms under one protocol with the TorchRL pipeline of the [hivex](https://github.com/hivex-research/hivex) repository (`src/hivex/training/baseline/torchrl`): IPPO, MAPPO and HAPPO on every task and terrain level or layout pattern of all five environments, and QMIX on the three environments with discrete actions (Wind Farm Control, Wildfire Resource Management, Ocean Plastic Collection). Every cell is trained three times with different seeds, and each trained policy is tested for ten episodes with learning switched off on a held-out seed. Drone-Based Reforestation and Aerial Wildfire Suppression were run twice, with vector observations only (`vector`) and with the cameras through a convolutional encoder (`camera`). The training budgets per task and algorithm come from the experiment configs in the hivex repository.
+
+```
+results/<Environment>/torchrl/
+  vector/  or  camera/
+    <algorithm>/train/<run>/   metrics.jsonl (training metrics and the evaluation return during training), done.json, best.json
+    <algorithm>/test/<run>/    metrics.jsonl (the ten test episodes of the best checkpoint), done.json
+    test_returns.csv           per-agent test return of every task, level, algorithm and seed
+  plots/vector/  or  plots/camera/
+    <Experiment>_task_<t>_<name>.pdf   learning curves of one task: one panel per terrain level or layout pattern
+```
+
+The figures show the evaluation return of the three training seeds during training (thin lines), their mean (thick line) and the test return of every seed's best checkpoint (hollow markers). The `test_returns.csv` files and the test logs are what the paper's tables are made from (`tools/torchrl_tables.py` in the hivex repository). The per-agent return is the team return divided by the number of agents, so it is comparable across agent counts.
+
+The checkpoints of every training run, `policy.pt` (final) and `policy_best.pt` (best evaluation return), are zipped per experiment and algorithm (`torchrl_<Experiment>_<algorithm>_checkpoints.zip`, 10 GB in total) and shared the same way as the ML-Agents checkpoints above; the links follow.
+
 # ✨ Submit your own Results to the [HIVEX Leaderboard](https://huggingface.co/spaces/hivex-research/hivex-leaderboard) on Huggingface 🤗
 
 1. Install all dependencies as described in the [HIVEX repository README](https://github.com/hivex-research/hivex/tree/main).

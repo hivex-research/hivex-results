@@ -1,0 +1,12 @@
+{
+  "mode": "test",
+  "params": {
+    "terrain_elevation": 5,
+    "task": 4,
+    "visual_observations": 1
+  },
+  "run_id": 2,
+  "seed": 6002,
+  "checkpoint": "D:\\dev\\HIVEX\\hivex\\results_torchrl\\ppo\\AerialWildfireSuppression_camera\\train\\AerialWildfireSuppression_camera_terrain_elevation_5_task_4_visual_observations_1_run_id_2_train",
+  "finished": "2026-11-29T12:49:55+00:00"
+}

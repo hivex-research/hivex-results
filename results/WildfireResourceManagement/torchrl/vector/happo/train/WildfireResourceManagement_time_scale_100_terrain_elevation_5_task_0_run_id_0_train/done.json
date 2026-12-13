@@ -1,0 +1,12 @@
+{
+  "mode": "train",
+  "params": {
+    "time_scale": 100,
+    "terrain_elevation": 5,
+    "task": 0
+  },
+  "run_id": 0,
+  "seed": 5000,
+  "total_frames": 600000,
+  "finished": "2026-11-08T08:28:05+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "train",
+  "params": {
+    "pattern": 2,
+    "task": 2
+  },
+  "run_id": 0,
+  "seed": 5000,
+  "total_frames": 700000,
+  "finished": "2026-11-05T21:21:41+00:00"
+}

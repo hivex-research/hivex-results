@@ -1,0 +1,5 @@
+{
+ "frames": 402000,
+ "eval/return_mean": 238.09116821289064,
+ "checkpoint": "qnet_best.pt"
+}

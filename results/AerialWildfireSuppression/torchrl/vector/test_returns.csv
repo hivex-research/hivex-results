@@ -1,0 +1,406 @@
+task,task_name,terrain_elevation,algorithm,seed,test_agent_return
+0,Main,1,IPPO,0,27.2575
+0,Main,1,IPPO,1,25.7626
+0,Main,1,IPPO,2,31.8226
+0,Main,2,IPPO,0,4.4174
+0,Main,2,IPPO,1,7.4925
+0,Main,2,IPPO,2,2.5718
+0,Main,3,IPPO,0,0.9175
+0,Main,3,IPPO,1,1.3269
+0,Main,3,IPPO,2,5.2866
+0,Main,4,IPPO,0,1.1033
+0,Main,4,IPPO,1,2.8608
+0,Main,4,IPPO,2,-3.4986
+0,Main,5,IPPO,0,1.5087
+0,Main,5,IPPO,1,0.1439
+0,Main,5,IPPO,2,-2.2320
+1,Maximize Extinguishing Trees,1,IPPO,0,0.0000
+1,Maximize Extinguishing Trees,1,IPPO,1,0.0000
+1,Maximize Extinguishing Trees,1,IPPO,2,-0.9000
+1,Maximize Extinguishing Trees,2,IPPO,0,0.0000
+1,Maximize Extinguishing Trees,2,IPPO,1,-0.9667
+1,Maximize Extinguishing Trees,2,IPPO,2,-1.0000
+1,Maximize Extinguishing Trees,3,IPPO,0,0.0000
+1,Maximize Extinguishing Trees,3,IPPO,1,0.0000
+1,Maximize Extinguishing Trees,3,IPPO,2,0.0000
+1,Maximize Extinguishing Trees,4,IPPO,0,0.0000
+1,Maximize Extinguishing Trees,4,IPPO,1,0.0000
+1,Maximize Extinguishing Trees,4,IPPO,2,-1.0000
+1,Maximize Extinguishing Trees,5,IPPO,0,0.0000
+1,Maximize Extinguishing Trees,5,IPPO,1,0.0000
+1,Maximize Extinguishing Trees,5,IPPO,2,-1.0000
+2,Maximize Preparing Trees,1,IPPO,0,4.2922
+2,Maximize Preparing Trees,1,IPPO,1,2.1516
+2,Maximize Preparing Trees,1,IPPO,2,5.6419
+2,Maximize Preparing Trees,2,IPPO,0,0.0000
+2,Maximize Preparing Trees,2,IPPO,1,6.6668
+2,Maximize Preparing Trees,2,IPPO,2,6.9280
+2,Maximize Preparing Trees,3,IPPO,0,0.0000
+2,Maximize Preparing Trees,3,IPPO,1,0.0000
+2,Maximize Preparing Trees,3,IPPO,2,7.6687
+2,Maximize Preparing Trees,4,IPPO,0,6.5644
+2,Maximize Preparing Trees,4,IPPO,1,7.5536
+2,Maximize Preparing Trees,4,IPPO,2,5.7578
+2,Maximize Preparing Trees,5,IPPO,0,6.5816
+2,Maximize Preparing Trees,5,IPPO,1,7.8215
+2,Maximize Preparing Trees,5,IPPO,2,0.0000
+3,Minimize Time of Fire Burning,1,IPPO,0,37.8737
+3,Minimize Time of Fire Burning,1,IPPO,1,40.6989
+3,Minimize Time of Fire Burning,1,IPPO,2,38.4838
+3,Minimize Time of Fire Burning,2,IPPO,0,25.8327
+3,Minimize Time of Fire Burning,2,IPPO,1,24.2464
+3,Minimize Time of Fire Burning,2,IPPO,2,27.6715
+3,Minimize Time of Fire Burning,3,IPPO,0,22.3083
+3,Minimize Time of Fire Burning,3,IPPO,1,20.1950
+3,Minimize Time of Fire Burning,3,IPPO,2,23.2312
+3,Minimize Time of Fire Burning,4,IPPO,0,20.8631
+3,Minimize Time of Fire Burning,4,IPPO,1,21.8570
+3,Minimize Time of Fire Burning,4,IPPO,2,18.6112
+3,Minimize Time of Fire Burning,5,IPPO,0,19.5573
+3,Minimize Time of Fire Burning,5,IPPO,1,25.4139
+3,Minimize Time of Fire Burning,5,IPPO,2,19.6425
+4,Protect Village,1,IPPO,0,-35.4642
+4,Protect Village,1,IPPO,1,-15.7387
+4,Protect Village,1,IPPO,2,4.6884
+4,Protect Village,2,IPPO,0,-63.0908
+4,Protect Village,2,IPPO,1,-58.8002
+4,Protect Village,2,IPPO,2,-57.4678
+4,Protect Village,3,IPPO,0,-65.6713
+4,Protect Village,3,IPPO,1,-67.0893
+4,Protect Village,3,IPPO,2,-69.4059
+4,Protect Village,4,IPPO,0,-67.6621
+4,Protect Village,4,IPPO,1,-64.2692
+4,Protect Village,4,IPPO,2,-64.3660
+4,Protect Village,5,IPPO,0,-65.9658
+4,Protect Village,5,IPPO,1,-62.8606
+4,Protect Village,5,IPPO,2,-67.2050
+5,Pick Up Water,1,IPPO,0,96.0156
+5,Pick Up Water,1,IPPO,1,95.8611
+5,Pick Up Water,1,IPPO,2,95.4700
+5,Pick Up Water,2,IPPO,0,95.7744
+5,Pick Up Water,2,IPPO,1,96.0622
+5,Pick Up Water,2,IPPO,2,95.8800
+5,Pick Up Water,3,IPPO,0,95.1900
+5,Pick Up Water,3,IPPO,1,95.6933
+5,Pick Up Water,3,IPPO,2,96.1756
+5,Pick Up Water,4,IPPO,0,95.8411
+5,Pick Up Water,4,IPPO,1,95.1956
+5,Pick Up Water,4,IPPO,2,95.2589
+5,Pick Up Water,5,IPPO,0,95.5133
+5,Pick Up Water,5,IPPO,1,95.7922
+5,Pick Up Water,5,IPPO,2,96.1044
+6,Drop Water,1,IPPO,0,99.6689
+6,Drop Water,1,IPPO,1,99.6989
+6,Drop Water,1,IPPO,2,99.5322
+6,Drop Water,2,IPPO,0,99.7167
+6,Drop Water,2,IPPO,1,98.8044
+6,Drop Water,2,IPPO,2,99.8111
+6,Drop Water,3,IPPO,0,99.9478
+6,Drop Water,3,IPPO,1,99.8933
+6,Drop Water,3,IPPO,2,99.8311
+6,Drop Water,4,IPPO,0,93.0433
+6,Drop Water,4,IPPO,1,99.9644
+6,Drop Water,4,IPPO,2,86.5789
+6,Drop Water,5,IPPO,0,73.3200
+6,Drop Water,5,IPPO,1,86.6444
+6,Drop Water,5,IPPO,2,93.1478
+7,Find Fire,1,IPPO,0,77.5556
+7,Find Fire,1,IPPO,1,62.4411
+7,Find Fire,1,IPPO,2,76.4033
+7,Find Fire,2,IPPO,0,81.7856
+7,Find Fire,2,IPPO,1,77.3744
+7,Find Fire,2,IPPO,2,68.8256
+7,Find Fire,3,IPPO,0,76.8133
+7,Find Fire,3,IPPO,1,64.3567
+7,Find Fire,3,IPPO,2,74.1822
+7,Find Fire,4,IPPO,0,72.6233
+7,Find Fire,4,IPPO,1,65.0644
+7,Find Fire,4,IPPO,2,79.0556
+7,Find Fire,5,IPPO,0,69.1556
+7,Find Fire,5,IPPO,1,72.6522
+7,Find Fire,5,IPPO,2,75.5411
+8,Find Village,1,IPPO,0,46.4178
+8,Find Village,1,IPPO,1,42.9567
+8,Find Village,1,IPPO,2,44.9922
+8,Find Village,2,IPPO,0,46.9545
+8,Find Village,2,IPPO,1,31.9533
+8,Find Village,2,IPPO,2,58.1011
+8,Find Village,3,IPPO,0,22.7822
+8,Find Village,3,IPPO,1,35.9400
+8,Find Village,3,IPPO,2,43.7900
+8,Find Village,4,IPPO,0,4.2200
+8,Find Village,4,IPPO,1,29.5589
+8,Find Village,4,IPPO,2,46.3345
+8,Find Village,5,IPPO,0,39.6900
+8,Find Village,5,IPPO,1,40.1645
+8,Find Village,5,IPPO,2,6.5289
+0,Main,1,MAPPO,0,17.7439
+0,Main,1,MAPPO,1,21.5010
+0,Main,1,MAPPO,2,27.0379
+0,Main,2,MAPPO,0,2.1444
+0,Main,2,MAPPO,1,4.1610
+0,Main,2,MAPPO,2,2.9846
+0,Main,3,MAPPO,0,2.8588
+0,Main,3,MAPPO,1,-2.6932
+0,Main,3,MAPPO,2,0.5825
+0,Main,4,MAPPO,0,3.2108
+0,Main,4,MAPPO,1,3.2308
+0,Main,4,MAPPO,2,-4.0151
+0,Main,5,MAPPO,0,0.6551
+0,Main,5,MAPPO,1,-0.5711
+0,Main,5,MAPPO,2,3.0292
+1,Maximize Extinguishing Trees,1,MAPPO,0,0.0000
+1,Maximize Extinguishing Trees,1,MAPPO,1,0.0000
+1,Maximize Extinguishing Trees,1,MAPPO,2,0.0000
+1,Maximize Extinguishing Trees,2,MAPPO,0,0.0000
+1,Maximize Extinguishing Trees,2,MAPPO,1,0.0000
+1,Maximize Extinguishing Trees,2,MAPPO,2,0.0000
+1,Maximize Extinguishing Trees,3,MAPPO,0,0.0000
+1,Maximize Extinguishing Trees,3,MAPPO,1,0.0000
+1,Maximize Extinguishing Trees,3,MAPPO,2,0.0000
+1,Maximize Extinguishing Trees,4,MAPPO,0,0.0000
+1,Maximize Extinguishing Trees,4,MAPPO,1,0.0000
+1,Maximize Extinguishing Trees,4,MAPPO,2,0.0000
+1,Maximize Extinguishing Trees,5,MAPPO,0,0.0000
+1,Maximize Extinguishing Trees,5,MAPPO,1,0.0000
+1,Maximize Extinguishing Trees,5,MAPPO,2,0.0000
+2,Maximize Preparing Trees,1,MAPPO,0,0.0000
+2,Maximize Preparing Trees,1,MAPPO,1,3.9667
+2,Maximize Preparing Trees,1,MAPPO,2,4.5238
+2,Maximize Preparing Trees,2,MAPPO,0,6.8722
+2,Maximize Preparing Trees,2,MAPPO,1,0.0000
+2,Maximize Preparing Trees,2,MAPPO,2,8.2194
+2,Maximize Preparing Trees,3,MAPPO,0,5.8291
+2,Maximize Preparing Trees,3,MAPPO,1,6.5854
+2,Maximize Preparing Trees,3,MAPPO,2,0.0000
+2,Maximize Preparing Trees,4,MAPPO,0,0.0000
+2,Maximize Preparing Trees,4,MAPPO,1,8.8487
+2,Maximize Preparing Trees,4,MAPPO,2,0.0000
+2,Maximize Preparing Trees,5,MAPPO,0,7.5365
+2,Maximize Preparing Trees,5,MAPPO,1,7.5764
+2,Maximize Preparing Trees,5,MAPPO,2,6.5726
+3,Minimize Time of Fire Burning,1,MAPPO,0,37.6696
+3,Minimize Time of Fire Burning,1,MAPPO,1,34.9132
+3,Minimize Time of Fire Burning,1,MAPPO,2,39.7149
+3,Minimize Time of Fire Burning,2,MAPPO,0,22.9586
+3,Minimize Time of Fire Burning,2,MAPPO,1,27.7115
+3,Minimize Time of Fire Burning,2,MAPPO,2,23.8330
+3,Minimize Time of Fire Burning,3,MAPPO,0,23.6147
+3,Minimize Time of Fire Burning,3,MAPPO,1,21.6980
+3,Minimize Time of Fire Burning,3,MAPPO,2,18.3030
+3,Minimize Time of Fire Burning,4,MAPPO,0,20.3404
+3,Minimize Time of Fire Burning,4,MAPPO,1,19.8185
+3,Minimize Time of Fire Burning,4,MAPPO,2,21.3757
+3,Minimize Time of Fire Burning,5,MAPPO,0,21.6895
+3,Minimize Time of Fire Burning,5,MAPPO,1,21.8318
+3,Minimize Time of Fire Burning,5,MAPPO,2,20.0934
+4,Protect Village,1,MAPPO,0,-24.8003
+4,Protect Village,1,MAPPO,1,-37.3469
+4,Protect Village,1,MAPPO,2,-24.5534
+4,Protect Village,2,MAPPO,0,-63.5148
+4,Protect Village,2,MAPPO,1,-54.3257
+4,Protect Village,2,MAPPO,2,-65.0951
+4,Protect Village,3,MAPPO,0,-65.1387
+4,Protect Village,3,MAPPO,1,-63.0066
+4,Protect Village,3,MAPPO,2,-55.1108
+4,Protect Village,4,MAPPO,0,-67.6891
+4,Protect Village,4,MAPPO,1,-66.9974
+4,Protect Village,4,MAPPO,2,-65.9741
+4,Protect Village,5,MAPPO,0,-56.2701
+4,Protect Village,5,MAPPO,1,-61.5529
+4,Protect Village,5,MAPPO,2,-67.7688
+5,Pick Up Water,1,MAPPO,0,96.0244
+5,Pick Up Water,1,MAPPO,1,95.9322
+5,Pick Up Water,1,MAPPO,2,96.4067
+5,Pick Up Water,2,MAPPO,0,96.2067
+5,Pick Up Water,2,MAPPO,1,95.9711
+5,Pick Up Water,2,MAPPO,2,95.5933
+5,Pick Up Water,3,MAPPO,0,96.5144
+5,Pick Up Water,3,MAPPO,1,95.7978
+5,Pick Up Water,3,MAPPO,2,95.7567
+5,Pick Up Water,4,MAPPO,0,96.0067
+5,Pick Up Water,4,MAPPO,1,95.4878
+5,Pick Up Water,4,MAPPO,2,95.6411
+5,Pick Up Water,5,MAPPO,0,95.7278
+5,Pick Up Water,5,MAPPO,1,95.8856
+5,Pick Up Water,5,MAPPO,2,95.8022
+6,Drop Water,1,MAPPO,0,99.6767
+6,Drop Water,1,MAPPO,1,99.7478
+6,Drop Water,1,MAPPO,2,99.4022
+6,Drop Water,2,MAPPO,0,99.8511
+6,Drop Water,2,MAPPO,1,99.8356
+6,Drop Water,2,MAPPO,2,99.8889
+6,Drop Water,3,MAPPO,0,99.9367
+6,Drop Water,3,MAPPO,1,99.9500
+6,Drop Water,3,MAPPO,2,99.0222
+6,Drop Water,4,MAPPO,0,99.8122
+6,Drop Water,4,MAPPO,1,99.8044
+6,Drop Water,4,MAPPO,2,93.2722
+6,Drop Water,5,MAPPO,0,99.5311
+6,Drop Water,5,MAPPO,1,92.9222
+6,Drop Water,5,MAPPO,2,99.9578
+7,Find Fire,1,MAPPO,0,32.4672
+7,Find Fire,1,MAPPO,1,81.8722
+7,Find Fire,1,MAPPO,2,87.6333
+7,Find Fire,2,MAPPO,0,69.1922
+7,Find Fire,2,MAPPO,1,58.1233
+7,Find Fire,2,MAPPO,2,55.6056
+7,Find Fire,3,MAPPO,0,70.0745
+7,Find Fire,3,MAPPO,1,71.6933
+7,Find Fire,3,MAPPO,2,76.1089
+7,Find Fire,4,MAPPO,0,65.1145
+7,Find Fire,4,MAPPO,1,67.4689
+7,Find Fire,4,MAPPO,2,64.9800
+7,Find Fire,5,MAPPO,0,65.3400
+7,Find Fire,5,MAPPO,1,62.3933
+7,Find Fire,5,MAPPO,2,54.4467
+8,Find Village,1,MAPPO,0,27.4289
+8,Find Village,1,MAPPO,1,57.0645
+8,Find Village,1,MAPPO,2,49.6367
+8,Find Village,2,MAPPO,0,28.2856
+8,Find Village,2,MAPPO,1,32.5878
+8,Find Village,2,MAPPO,2,26.4222
+8,Find Village,3,MAPPO,0,19.1111
+8,Find Village,3,MAPPO,1,37.2233
+8,Find Village,3,MAPPO,2,39.3411
+8,Find Village,4,MAPPO,0,57.0856
+8,Find Village,4,MAPPO,1,14.6689
+8,Find Village,4,MAPPO,2,60.0756
+8,Find Village,5,MAPPO,0,31.6445
+8,Find Village,5,MAPPO,1,30.5100
+8,Find Village,5,MAPPO,2,32.7800
+0,Main,1,HAPPO,0,26.5999
+0,Main,1,HAPPO,1,24.9925
+0,Main,1,HAPPO,2,22.4273
+0,Main,2,HAPPO,0,6.2761
+0,Main,2,HAPPO,1,4.1679
+0,Main,2,HAPPO,2,5.0283
+0,Main,3,HAPPO,0,10.5293
+0,Main,3,HAPPO,1,0.9552
+0,Main,3,HAPPO,2,0.1036
+0,Main,4,HAPPO,0,-1.2691
+0,Main,4,HAPPO,1,0.1785
+0,Main,4,HAPPO,2,2.7117
+0,Main,5,HAPPO,0,0.1505
+0,Main,5,HAPPO,1,-1.1200
+0,Main,5,HAPPO,2,6.6708
+1,Maximize Extinguishing Trees,1,HAPPO,0,-0.2217
+1,Maximize Extinguishing Trees,1,HAPPO,1,-0.3000
+1,Maximize Extinguishing Trees,1,HAPPO,2,-0.6667
+1,Maximize Extinguishing Trees,2,HAPPO,0,-0.3333
+1,Maximize Extinguishing Trees,2,HAPPO,1,0.0000
+1,Maximize Extinguishing Trees,2,HAPPO,2,-0.3333
+1,Maximize Extinguishing Trees,3,HAPPO,0,-1.7000
+1,Maximize Extinguishing Trees,3,HAPPO,1,0.0000
+1,Maximize Extinguishing Trees,3,HAPPO,2,0.0000
+1,Maximize Extinguishing Trees,4,HAPPO,0,0.0000
+1,Maximize Extinguishing Trees,4,HAPPO,1,0.0000
+1,Maximize Extinguishing Trees,4,HAPPO,2,0.0000
+1,Maximize Extinguishing Trees,5,HAPPO,0,0.0000
+1,Maximize Extinguishing Trees,5,HAPPO,1,0.0000
+1,Maximize Extinguishing Trees,5,HAPPO,2,0.0000
+2,Maximize Preparing Trees,1,HAPPO,0,8.1790
+2,Maximize Preparing Trees,1,HAPPO,1,6.7203
+2,Maximize Preparing Trees,1,HAPPO,2,1.8973
+2,Maximize Preparing Trees,2,HAPPO,0,5.2209
+2,Maximize Preparing Trees,2,HAPPO,1,0.0000
+2,Maximize Preparing Trees,2,HAPPO,2,5.7717
+2,Maximize Preparing Trees,3,HAPPO,0,6.5867
+2,Maximize Preparing Trees,3,HAPPO,1,4.5305
+2,Maximize Preparing Trees,3,HAPPO,2,5.0695
+2,Maximize Preparing Trees,4,HAPPO,0,5.3255
+2,Maximize Preparing Trees,4,HAPPO,1,4.7172
+2,Maximize Preparing Trees,4,HAPPO,2,4.3504
+2,Maximize Preparing Trees,5,HAPPO,0,7.5215
+2,Maximize Preparing Trees,5,HAPPO,1,0.0000
+2,Maximize Preparing Trees,5,HAPPO,2,6.8150
+3,Minimize Time of Fire Burning,1,HAPPO,0,32.6314
+3,Minimize Time of Fire Burning,1,HAPPO,1,38.0225
+3,Minimize Time of Fire Burning,1,HAPPO,2,38.6677
+3,Minimize Time of Fire Burning,2,HAPPO,0,23.6105
+3,Minimize Time of Fire Burning,2,HAPPO,1,25.1601
+3,Minimize Time of Fire Burning,2,HAPPO,2,29.0105
+3,Minimize Time of Fire Burning,3,HAPPO,0,19.8295
+3,Minimize Time of Fire Burning,3,HAPPO,1,18.6407
+3,Minimize Time of Fire Burning,3,HAPPO,2,21.3709
+3,Minimize Time of Fire Burning,4,HAPPO,0,18.9747
+3,Minimize Time of Fire Burning,4,HAPPO,1,19.7946
+3,Minimize Time of Fire Burning,4,HAPPO,2,18.4873
+3,Minimize Time of Fire Burning,5,HAPPO,0,19.7151
+3,Minimize Time of Fire Burning,5,HAPPO,1,22.5659
+3,Minimize Time of Fire Burning,5,HAPPO,2,20.0934
+4,Protect Village,1,HAPPO,0,-4.1770
+4,Protect Village,1,HAPPO,1,-20.5663
+4,Protect Village,1,HAPPO,2,-0.9195
+4,Protect Village,2,HAPPO,0,-59.9548
+4,Protect Village,2,HAPPO,1,-43.6250
+4,Protect Village,2,HAPPO,2,-55.5225
+4,Protect Village,3,HAPPO,0,-67.9643
+4,Protect Village,3,HAPPO,1,-67.0267
+4,Protect Village,3,HAPPO,2,-69.3853
+4,Protect Village,4,HAPPO,0,-66.0937
+4,Protect Village,4,HAPPO,1,-68.0810
+4,Protect Village,4,HAPPO,2,-61.1407
+4,Protect Village,5,HAPPO,0,-59.1022
+4,Protect Village,5,HAPPO,1,-68.2504
+4,Protect Village,5,HAPPO,2,-68.0371
+5,Pick Up Water,1,HAPPO,0,95.0956
+5,Pick Up Water,1,HAPPO,1,95.7567
+5,Pick Up Water,1,HAPPO,2,96.1544
+5,Pick Up Water,2,HAPPO,0,95.6200
+5,Pick Up Water,2,HAPPO,1,95.3900
+5,Pick Up Water,2,HAPPO,2,96.3533
+5,Pick Up Water,3,HAPPO,0,95.9056
+5,Pick Up Water,3,HAPPO,1,95.5511
+5,Pick Up Water,3,HAPPO,2,95.9356
+5,Pick Up Water,4,HAPPO,0,95.7567
+5,Pick Up Water,4,HAPPO,1,95.7633
+5,Pick Up Water,4,HAPPO,2,95.0233
+5,Pick Up Water,5,HAPPO,0,95.8289
+5,Pick Up Water,5,HAPPO,1,95.9933
+5,Pick Up Water,5,HAPPO,2,95.9456
+6,Drop Water,1,HAPPO,0,99.6711
+6,Drop Water,1,HAPPO,1,86.3678
+6,Drop Water,1,HAPPO,2,99.0122
+6,Drop Water,2,HAPPO,0,99.8022
+6,Drop Water,2,HAPPO,1,99.8478
+6,Drop Water,2,HAPPO,2,99.9544
+6,Drop Water,3,HAPPO,0,99.4756
+6,Drop Water,3,HAPPO,1,99.7889
+6,Drop Water,3,HAPPO,2,99.8322
+6,Drop Water,4,HAPPO,0,93.2533
+6,Drop Water,4,HAPPO,1,99.9256
+6,Drop Water,4,HAPPO,2,93.3056
+6,Drop Water,5,HAPPO,0,99.9389
+6,Drop Water,5,HAPPO,1,99.9589
+6,Drop Water,5,HAPPO,2,86.6444
+7,Find Fire,1,HAPPO,0,83.0222
+7,Find Fire,1,HAPPO,1,67.9444
+7,Find Fire,1,HAPPO,2,70.2089
+7,Find Fire,2,HAPPO,0,76.4489
+7,Find Fire,2,HAPPO,1,64.7344
+7,Find Fire,2,HAPPO,2,80.8200
+7,Find Fire,3,HAPPO,0,67.3133
+7,Find Fire,3,HAPPO,1,75.8911
+7,Find Fire,3,HAPPO,2,73.7222
+7,Find Fire,4,HAPPO,0,79.6389
+7,Find Fire,4,HAPPO,1,68.7433
+7,Find Fire,4,HAPPO,2,71.6589
+7,Find Fire,5,HAPPO,0,69.9422
+7,Find Fire,5,HAPPO,1,75.8567
+7,Find Fire,5,HAPPO,2,71.3500
+8,Find Village,1,HAPPO,0,25.1300
+8,Find Village,1,HAPPO,1,10.3345
+8,Find Village,1,HAPPO,2,1.6733
+8,Find Village,2,HAPPO,0,-13.7400
+8,Find Village,2,HAPPO,1,16.7978
+8,Find Village,2,HAPPO,2,35.9222
+8,Find Village,3,HAPPO,0,9.4756
+8,Find Village,3,HAPPO,1,61.7056
+8,Find Village,3,HAPPO,2,0.1845
+8,Find Village,4,HAPPO,0,28.8556
+8,Find Village,4,HAPPO,1,28.4767
+8,Find Village,4,HAPPO,2,30.1389
+8,Find Village,5,HAPPO,0,12.7911
+8,Find Village,5,HAPPO,1,34.8567
+8,Find Village,5,HAPPO,2,37.7533

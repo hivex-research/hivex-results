@@ -1,0 +1,5 @@
+{
+ "frames": 900000,
+ "eval/return_mean": 673.2601867675781,
+ "checkpoint": "policy_best.pt"
+}

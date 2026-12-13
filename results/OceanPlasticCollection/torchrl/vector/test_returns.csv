@@ -1,0 +1,49 @@
+task,task_name,level,algorithm,seed,test_agent_return
+0,Main,,IPPO,0,352.5667
+0,Main,,IPPO,1,179.1000
+0,Main,,IPPO,2,227.1333
+1,Find Highest Polluted Area,,IPPO,0,199.4625
+1,Find Highest Polluted Area,,IPPO,1,173.6657
+1,Find Highest Polluted Area,,IPPO,2,142.4039
+2,Group Up,,IPPO,0,189.7191
+2,Group Up,,IPPO,1,188.7033
+2,Group Up,,IPPO,2,188.2243
+3,Avoid Plastic,,IPPO,0,152.1942
+3,Avoid Plastic,,IPPO,1,94.6663
+3,Avoid Plastic,,IPPO,2,159.7708
+0,Main,,MAPPO,0,285.2000
+0,Main,,MAPPO,1,171.8000
+0,Main,,MAPPO,2,244.8000
+1,Find Highest Polluted Area,,MAPPO,0,195.3637
+1,Find Highest Polluted Area,,MAPPO,1,191.4837
+1,Find Highest Polluted Area,,MAPPO,2,168.7952
+2,Group Up,,MAPPO,0,202.8770
+2,Group Up,,MAPPO,1,181.6445
+2,Group Up,,MAPPO,2,200.8669
+3,Avoid Plastic,,MAPPO,0,168.5134
+3,Avoid Plastic,,MAPPO,1,165.2591
+3,Avoid Plastic,,MAPPO,2,133.5289
+0,Main,,HAPPO,0,202.5333
+0,Main,,HAPPO,1,184.6000
+0,Main,,HAPPO,2,260.2667
+1,Find Highest Polluted Area,,HAPPO,0,185.4780
+1,Find Highest Polluted Area,,HAPPO,1,165.1235
+1,Find Highest Polluted Area,,HAPPO,2,163.6746
+2,Group Up,,HAPPO,0,160.2395
+2,Group Up,,HAPPO,1,168.4887
+2,Group Up,,HAPPO,2,210.9182
+3,Avoid Plastic,,HAPPO,0,130.0215
+3,Avoid Plastic,,HAPPO,1,133.3905
+3,Avoid Plastic,,HAPPO,2,115.1064
+0,Main,,QMIX,0,35.3667
+0,Main,,QMIX,1,-26.5000
+0,Main,,QMIX,2,39.3000
+1,Find Highest Polluted Area,,QMIX,0,133.8701
+1,Find Highest Polluted Area,,QMIX,1,121.8248
+1,Find Highest Polluted Area,,QMIX,2,169.5425
+2,Group Up,,QMIX,0,16.0701
+2,Group Up,,QMIX,1,53.8513
+2,Group Up,,QMIX,2,46.9158
+3,Avoid Plastic,,QMIX,0,24.4237
+3,Avoid Plastic,,QMIX,1,-2.8950
+3,Avoid Plastic,,QMIX,2,32.4012

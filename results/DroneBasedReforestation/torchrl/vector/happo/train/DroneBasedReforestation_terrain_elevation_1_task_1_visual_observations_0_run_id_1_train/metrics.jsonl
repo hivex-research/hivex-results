@@ -1,0 +1,188 @@
+{"step": 0, "eval/returns": [-2.5999999046325684, -4.0, -3.0, -3.000000476837158, -3.0, -3.3499999046325684, -2.0, -2.000000238418579, -3.250000238418579, -2.8500001430511475], "eval/agent_returns": [-0.8666666348775228, -1.3333333333333333, -1.0, -1.0000001589457195, -1.0, -1.1166666348775227, -0.6666666666666666, -0.6666667461395264, -1.083333412806193, -0.9500000476837158], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": -2.90500009059906, "eval/agent_return_mean": -0.96833336353302}
+{"step": 6000, "train/actor_loss": -0.025458337118228275, "train/critic_loss": 0.0018202324863523245, "train/skipped_updates": 0, "train/reward_mean": -0.002461508847773075}
+{"step": 12000, "train/actor_loss": -0.030600736538569134, "train/critic_loss": 0.04277019947767258, "train/skipped_updates": 0, "train/reward_mean": -0.0011500718537718058}
+{"step": 18000, "train/actor_loss": -0.04872763704042882, "train/critic_loss": 0.01870771124958992, "train/skipped_updates": 0, "train/reward_mean": -0.0011011030292138457}
+{"step": 24000, "train/actor_loss": -0.029240429401397705, "train/critic_loss": 0.009262305684387684, "train/skipped_updates": 0, "train/reward_mean": -0.001285261008888483}
+{"step": 30000, "train/actor_loss": -0.050561901181936264, "train/critic_loss": 0.0019421458709985018, "train/skipped_updates": 0, "train/reward_mean": -0.002121136523783207}
+{"step": 36000, "train/actor_loss": -0.03597880837817987, "train/critic_loss": 0.0006848388002254069, "train/skipped_updates": 0, "train/reward_mean": -0.002500000176951289}
+{"step": 42000, "train/actor_loss": -0.03143500971297423, "train/critic_loss": 0.027221886441111565, "train/skipped_updates": 0, "train/reward_mean": -0.0012222223449498415}
+{"step": 48000, "train/actor_loss": -0.028505543246865273, "train/critic_loss": 0.005037717521190643, "train/skipped_updates": 0, "train/reward_mean": -0.0016919643385335803}
+{"step": 54000, "train/actor_loss": -0.017228829810240615, "train/critic_loss": 0.017624417319893837, "train/skipped_updates": 0, "train/reward_mean": 0.001733271055854857}
+{"step": 54000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 60000, "train/actor_loss": -0.0554237055281798, "train/critic_loss": 0.0007256401586346328, "train/skipped_updates": 0, "train/reward_mean": -0.00047500000800937414}
+{"step": 66000, "train/actor_loss": -0.021584384764234226, "train/critic_loss": 0.03621416911482811, "train/skipped_updates": 0, "train/reward_mean": 0.002138397889211774}
+{"step": 72000, "train/actor_loss": -0.01415441472393771, "train/critic_loss": 0.0746936947107315, "train/skipped_updates": 0, "train/reward_mean": 0.0027279676869511604}
+{"step": 78000, "train/actor_loss": -0.03171410939345757, "train/critic_loss": 0.0021381485275924206, "train/skipped_updates": 0, "train/reward_mean": 0.00018894397362601012}
+{"step": 84000, "train/actor_loss": -0.030387194206317265, "train/critic_loss": 0.014426816254854202, "train/skipped_updates": 0, "train/reward_mean": 0.0010780302109196782}
+{"step": 90000, "train/actor_loss": -0.015068147331476212, "train/critic_loss": 0.0016594335902482271, "train/skipped_updates": 0, "train/reward_mean": -0.0004850771219935268}
+{"step": 96000, "train/actor_loss": -0.03376124116281668, "train/critic_loss": 0.0009025055915117264, "train/skipped_updates": 0, "train/reward_mean": 0.00014156039105728269}
+{"step": 102000, "train/actor_loss": -0.018782223264376324, "train/critic_loss": 0.0003968781093135476, "train/skipped_updates": 0, "train/reward_mean": -0.00028611114248633385}
+{"step": 102000, "eval/returns": [17.49993324279785, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5726149678230286, 0.0, 0.0, 0.0], "eval/agent_returns": [5.833311080932617, 0.0, 0.0, 0.0, 0.0, 0.0, 0.19087165594100952, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 1.807254821062088, "eval/agent_return_mean": 0.6024182736873627}
+{"step": 108000, "train/actor_loss": -0.00792974109450976, "train/critic_loss": 0.001515829935669899, "train/skipped_updates": 0, "train/reward_mean": 0.00031647380092181265}
+{"step": 114000, "train/actor_loss": -0.035252378632624946, "train/critic_loss": 0.0007525049149990082, "train/skipped_updates": 0, "train/reward_mean": 0.00016193039482459426}
+{"step": 120000, "train/actor_loss": 0.008556351065635681, "train/critic_loss": 0.00282306014560163, "train/skipped_updates": 0, "train/reward_mean": 0.0010618213564157486}
+{"step": 126000, "train/actor_loss": -0.05546385360260805, "train/critic_loss": 0.0006950528477318585, "train/skipped_updates": 0, "train/reward_mean": -1.5661515135434456e-05}
+{"step": 132000, "train/actor_loss": -0.03155685553792864, "train/critic_loss": 0.10540256649255753, "train/skipped_updates": 0, "train/reward_mean": 0.0012416666140779853}
+{"step": 138000, "train/actor_loss": -0.03718182444572449, "train/critic_loss": 0.0033356586936861277, "train/skipped_updates": 0, "train/reward_mean": 0.0002844461123459041}
+{"step": 144000, "train/actor_loss": -0.040982658664385475, "train/critic_loss": 0.0010685496963560581, "train/skipped_updates": 0, "train/reward_mean": -0.0008249999955296516}
+{"step": 150000, "train/actor_loss": -0.06873504258692265, "train/critic_loss": 0.0002197682624682784, "train/skipped_updates": 0, "train/reward_mean": -0.00027500002761371434}
+{"step": 150000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.194653511047363], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 3.3982178370157876], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 1.0194653511047362, "eval/agent_return_mean": 0.3398217837015788}
+{"step": 156000, "train/actor_loss": -0.007534478325396776, "train/critic_loss": 0.02317734807729721, "train/skipped_updates": 0, "train/reward_mean": 0.0008527819882147014}
+{"step": 162000, "train/actor_loss": -0.01531143207103014, "train/critic_loss": 0.007408011704683304, "train/skipped_updates": 0, "train/reward_mean": 0.0002878175291698426}
+{"step": 168000, "train/actor_loss": -0.03398864343762398, "train/critic_loss": 0.00883230846375227, "train/skipped_updates": 0, "train/reward_mean": -0.00022384100884664804}
+{"step": 174000, "train/actor_loss": -0.01025390283515056, "train/critic_loss": 0.0006919982843101025, "train/skipped_updates": 0, "train/reward_mean": -0.00018349212768953294}
+{"step": 180000, "train/actor_loss": -0.03435155749320984, "train/critic_loss": 0.010493738576769829, "train/skipped_updates": 0, "train/reward_mean": 0.00014599593123421073}
+{"step": 186000, "train/actor_loss": -0.032367565048237644, "train/critic_loss": 0.0004990041488781571, "train/skipped_updates": 0, "train/reward_mean": 2.1317175196600147e-05}
+{"step": 192000, "train/actor_loss": -0.025315191596746445, "train/critic_loss": 0.008704368956387043, "train/skipped_updates": 0, "train/reward_mean": 0.0009918847354128957}
+{"step": 198000, "train/actor_loss": -0.04958115456004938, "train/critic_loss": 0.0005967800389043987, "train/skipped_updates": 0, "train/reward_mean": -0.00027777778450399637}
+{"step": 204000, "train/actor_loss": 0.00802971220885714, "train/critic_loss": 0.03136257827281952, "train/skipped_updates": 0, "train/reward_mean": 0.0006133930874057114}
+{"step": 204000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 210000, "train/actor_loss": -0.0157475999246041, "train/critic_loss": 0.011698010377585888, "train/skipped_updates": 0, "train/reward_mean": 0.0009535470744594932}
+{"step": 216000, "train/actor_loss": -0.05273449172576269, "train/critic_loss": 0.024622876197099686, "train/skipped_updates": 0, "train/reward_mean": 0.0038018026389181614}
+{"step": 222000, "train/actor_loss": -0.05732551030814648, "train/critic_loss": 0.019207937642931938, "train/skipped_updates": 0, "train/reward_mean": 0.002198236994445324}
+{"step": 228000, "train/actor_loss": -0.022858448326587677, "train/critic_loss": 0.016674060374498367, "train/skipped_updates": 0, "train/reward_mean": 0.0015961473109200597}
+{"step": 234000, "train/actor_loss": -0.06655484313766162, "train/critic_loss": 0.005677873268723488, "train/skipped_updates": 0, "train/reward_mean": -5.225220593274571e-05}
+{"step": 240000, "train/actor_loss": -0.023618372157216072, "train/critic_loss": 0.003453656332567334, "train/skipped_updates": 0, "train/reward_mean": 0.00013078654592391104}
+{"step": 246000, "train/actor_loss": -0.03615768222759167, "train/critic_loss": 0.021080560982227325, "train/skipped_updates": 0, "train/reward_mean": 0.001874999376013875}
+{"step": 252000, "train/actor_loss": -0.019180886757870514, "train/critic_loss": 0.0598030649125576, "train/skipped_updates": 0, "train/reward_mean": 0.0018099083099514246}
+{"step": 252000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 258000, "train/actor_loss": -0.05744855354229609, "train/critic_loss": 0.004214893560856581, "train/skipped_updates": 0, "train/reward_mean": -6.701813981635496e-05}
+{"step": 264000, "train/actor_loss": -0.014164095123608908, "train/critic_loss": 0.0005290922708809376, "train/skipped_updates": 0, "train/reward_mean": -0.0004249999765306711}
+{"step": 270000, "train/actor_loss": -0.011625992134213448, "train/critic_loss": 0.0013324209721758962, "train/skipped_updates": 0, "train/reward_mean": 0.0006361122359521687}
+{"step": 276000, "train/actor_loss": -0.02196021129687627, "train/critic_loss": 0.0006875424296595156, "train/skipped_updates": 0, "train/reward_mean": 0.00012728774163406342}
+{"step": 282000, "train/actor_loss": -0.020857797547553975, "train/critic_loss": 0.056192684918642044, "train/skipped_updates": 0, "train/reward_mean": 0.0014029532903805375}
+{"step": 288000, "train/actor_loss": -0.02134435437619686, "train/critic_loss": 0.0032939130906015635, "train/skipped_updates": 0, "train/reward_mean": 0.00048542997683398426}
+{"step": 294000, "train/actor_loss": -0.029313179819534223, "train/critic_loss": 0.0012547228252515197, "train/skipped_updates": 0, "train/reward_mean": 6.154757284093648e-05}
+{"step": 300000, "train/actor_loss": 0.001196444733068347, "train/critic_loss": 0.008631466887891293, "train/skipped_updates": 0, "train/reward_mean": 0.0020391785074025393}
+{"step": 300000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.07707709074020386, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.02569236358006795, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": -0.007707709074020385, "eval/agent_return_mean": -0.002569236358006795}
+{"step": 306000, "train/actor_loss": -0.029081368818879128, "train/critic_loss": 0.007434268947690725, "train/skipped_updates": 0, "train/reward_mean": 0.0003207522095181048}
+{"step": 312000, "train/actor_loss": -0.011312638719876608, "train/critic_loss": 0.005979106295853853, "train/skipped_updates": 0, "train/reward_mean": 0.0014672367833554745}
+{"step": 318000, "train/actor_loss": -0.05005228240042925, "train/critic_loss": 0.0018848023610189557, "train/skipped_updates": 0, "train/reward_mean": -0.00020277778094168752}
+{"step": 324000, "train/actor_loss": 0.018210682086646557, "train/critic_loss": 0.00028679720708169043, "train/skipped_updates": 0, "train/reward_mean": -0.0002749999985098839}
+{"step": 330000, "train/actor_loss": -0.01309982594102621, "train/critic_loss": 0.02229616418480873, "train/skipped_updates": 0, "train/reward_mean": 0.0014345385134220123}
+{"step": 336000, "train/actor_loss": -0.0173483785862724, "train/critic_loss": 0.005446636117994785, "train/skipped_updates": 0, "train/reward_mean": -0.00011916749645024538}
+{"step": 342000, "train/actor_loss": -0.05652361766745647, "train/critic_loss": 0.014902807772159576, "train/skipped_updates": 0, "train/reward_mean": 0.0008585768518969417}
+{"step": 348000, "train/actor_loss": -0.011053423707683882, "train/critic_loss": 0.0011505286674946547, "train/skipped_updates": 0, "train/reward_mean": -0.0001904008095152676}
+{"step": 354000, "train/actor_loss": -0.031240454874932766, "train/critic_loss": 0.009721530601382256, "train/skipped_updates": 0, "train/reward_mean": 0.0011310179252177477}
+{"step": 354000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 360000, "train/actor_loss": -0.03868628324319919, "train/critic_loss": 0.007225867826491594, "train/skipped_updates": 0, "train/reward_mean": 0.0021898900158703327}
+{"step": 366000, "train/actor_loss": -0.026540041901171207, "train/critic_loss": 0.005438690073788166, "train/skipped_updates": 0, "train/reward_mean": 0.0008094310178421438}
+{"step": 372000, "train/actor_loss": -0.010266854582975308, "train/critic_loss": 0.003715238533914089, "train/skipped_updates": 0, "train/reward_mean": 0.00020592045621015131}
+{"step": 378000, "train/actor_loss": -0.013175919031103453, "train/critic_loss": 0.0006458148709498346, "train/skipped_updates": 0, "train/reward_mean": 0.000412804598454386}
+{"step": 384000, "train/actor_loss": -0.009874877869151533, "train/critic_loss": 0.0798465758562088, "train/skipped_updates": 0, "train/reward_mean": 0.0023794316221028566}
+{"step": 390000, "train/actor_loss": -0.026723938683668774, "train/critic_loss": 0.006944645196199417, "train/skipped_updates": 0, "train/reward_mean": 0.0016698464751243591}
+{"step": 396000, "train/actor_loss": -0.024889962747693062, "train/critic_loss": 0.0017487631412222981, "train/skipped_updates": 0, "train/reward_mean": -0.00016767080524004996}
+{"step": 402000, "train/actor_loss": 0.030818217899650335, "train/critic_loss": 0.009974241256713867, "train/skipped_updates": 0, "train/reward_mean": 0.001490365364588797}
+{"step": 402000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 408000, "train/actor_loss": -0.02491041046838897, "train/critic_loss": 0.030768921598792076, "train/skipped_updates": 0, "train/reward_mean": 0.0003210397844668478}
+{"step": 414000, "train/actor_loss": -0.02704131867115696, "train/critic_loss": 0.012216717004776001, "train/skipped_updates": 0, "train/reward_mean": 0.0010157424258068204}
+{"step": 420000, "train/actor_loss": -0.062038879841566086, "train/critic_loss": 0.016064777970314026, "train/skipped_updates": 0, "train/reward_mean": 0.0038472507148981094}
+{"step": 426000, "train/actor_loss": -0.020118165761232376, "train/critic_loss": 0.01002875529229641, "train/skipped_updates": 0, "train/reward_mean": 0.0004338783328421414}
+{"step": 432000, "train/actor_loss": -0.0248911011343201, "train/critic_loss": 0.013094903901219368, "train/skipped_updates": 0, "train/reward_mean": 0.001299999887123704}
+{"step": 438000, "train/actor_loss": -0.041952031354109444, "train/critic_loss": 0.07444491237401962, "train/skipped_updates": 0, "train/reward_mean": 0.002804378978908062}
+{"step": 444000, "train/actor_loss": -0.003982256166636944, "train/critic_loss": 0.024665337055921555, "train/skipped_updates": 0, "train/reward_mean": 0.0010001008631661534}
+{"step": 450000, "train/actor_loss": -0.02695615527530511, "train/critic_loss": 0.019445806741714478, "train/skipped_updates": 0, "train/reward_mean": 0.00048651674296706915}
+{"step": 450000, "eval/returns": [0.0, 39.005558013916016, 0.0, 0.0, 0.3987010419368744, 4.7912797927856445, 12.57866382598877, 42.422157287597656, 0.0, 0.0], "eval/agent_returns": [0.0, 13.001852671305338, 0.0, 0.0, 0.13290034731229147, 1.5970932642618816, 4.192887941996257, 14.140719095865885, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 9.919635996222496, "eval/agent_return_mean": 3.3065453320741653}
+{"step": 456000, "train/actor_loss": -0.03739871519307295, "train/critic_loss": 0.002539649372920394, "train/skipped_updates": 0, "train/reward_mean": 0.000100819488579873}
+{"step": 462000, "train/actor_loss": -0.018216142586121958, "train/critic_loss": 0.004031794611364603, "train/skipped_updates": 0, "train/reward_mean": 0.0004212933126837015}
+{"step": 468000, "train/actor_loss": -0.029296074993908405, "train/critic_loss": 0.002244889736175537, "train/skipped_updates": 0, "train/reward_mean": -0.00043611109140329063}
+{"step": 474000, "train/actor_loss": -0.01553883155186971, "train/critic_loss": 0.006116463337093592, "train/skipped_updates": 0, "train/reward_mean": 0.0005082248826511204}
+{"step": 480000, "train/actor_loss": -0.03314912567536036, "train/critic_loss": 0.00021298106003087014, "train/skipped_updates": 0, "train/reward_mean": -4.444444857654162e-05}
+{"step": 486000, "train/actor_loss": -0.0644295085221529, "train/critic_loss": 0.015796950086951256, "train/skipped_updates": 0, "train/reward_mean": 0.0026095821522176266}
+{"step": 492000, "train/actor_loss": -0.06139071906606356, "train/critic_loss": 0.004233791958540678, "train/skipped_updates": 0, "train/reward_mean": 0.00036627816734835505}
+{"step": 498000, "train/actor_loss": -0.01735641590009133, "train/critic_loss": 0.0070291501469910145, "train/skipped_updates": 0, "train/reward_mean": 0.0012183896033093333}
+{"step": 504000, "train/actor_loss": -0.011656505443776647, "train/critic_loss": 0.003087135963141918, "train/skipped_updates": 0, "train/reward_mean": 0.0009588964167051017}
+{"step": 504000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 510000, "train/actor_loss": -0.01951782964169979, "train/critic_loss": 0.012755298055708408, "train/skipped_updates": 0, "train/reward_mean": 0.002644816180691123}
+{"step": 516000, "train/actor_loss": -0.005808543413877487, "train/critic_loss": 0.004621196538209915, "train/skipped_updates": 0, "train/reward_mean": 0.0006155961891636252}
+{"step": 522000, "train/actor_loss": 0.03205323964357376, "train/critic_loss": 0.0016167756402865052, "train/skipped_updates": 0, "train/reward_mean": 0.000508744444232434}
+{"step": 528000, "train/actor_loss": -0.02877791008601586, "train/critic_loss": 0.03434797376394272, "train/skipped_updates": 0, "train/reward_mean": 0.0033529039938002825}
+{"step": 534000, "train/actor_loss": -0.05897450695435206, "train/critic_loss": 0.009552915580570698, "train/skipped_updates": 0, "train/reward_mean": 0.0004730080545414239}
+{"step": 540000, "train/actor_loss": -0.03655975125730038, "train/critic_loss": 0.010278644971549511, "train/skipped_updates": 0, "train/reward_mean": 0.0019324386958032846}
+{"step": 546000, "train/actor_loss": -0.02325676125474274, "train/critic_loss": 0.0018046248005703092, "train/skipped_updates": 0, "train/reward_mean": 0.00026116822846233845}
+{"step": 552000, "train/actor_loss": -0.00044065093000729877, "train/critic_loss": 0.016072982922196388, "train/skipped_updates": 0, "train/reward_mean": 0.0018533430993556976}
+{"step": 552000, "eval/returns": [0.0, 0.741836667060852, 0.0, 0.0, 2.0909979343414307, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.24727888902028403, 0.0, 0.0, 0.6969993114471436, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.28328346014022826, "eval/agent_return_mean": 0.09442782004674276}
+{"step": 558000, "train/actor_loss": -0.05684727678696314, "train/critic_loss": 0.0018136163707822561, "train/skipped_updates": 0, "train/reward_mean": -8.533402433386073e-05}
+{"step": 564000, "train/actor_loss": -0.04222230426967144, "train/critic_loss": 0.02550758607685566, "train/skipped_updates": 0, "train/reward_mean": 0.0007526258705183864}
+{"step": 570000, "train/actor_loss": -0.0353726528895398, "train/critic_loss": 0.01110532321035862, "train/skipped_updates": 0, "train/reward_mean": 0.0015056142583489418}
+{"step": 576000, "train/actor_loss": -0.04882720407719413, "train/critic_loss": 0.035531722009181976, "train/skipped_updates": 0, "train/reward_mean": 0.001734563964419067}
+{"step": 582000, "train/actor_loss": -0.04247969388961792, "train/critic_loss": 0.009270652197301388, "train/skipped_updates": 0, "train/reward_mean": 0.0023511869367212057}
+{"step": 588000, "train/actor_loss": -0.06617379188537598, "train/critic_loss": 0.0032720083836466074, "train/skipped_updates": 0, "train/reward_mean": -0.0003192207950633019}
+{"step": 594000, "train/actor_loss": -0.07138464599847794, "train/critic_loss": 0.017169373109936714, "train/skipped_updates": 0, "train/reward_mean": 0.002699322300031781}
+{"step": 600000, "train/actor_loss": 0.01640625794728597, "train/critic_loss": 0.0006140272016637027, "train/skipped_updates": 0, "train/reward_mean": -5.277778109302744e-05}
+{"step": 600000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}
+{"step": 606000, "train/actor_loss": -0.04114867948616544, "train/critic_loss": 0.01508616004139185, "train/skipped_updates": 0, "train/reward_mean": 0.0033870094921439886}
+{"step": 612000, "train/actor_loss": -0.18492975768943629, "train/critic_loss": 0.008368689566850662, "train/skipped_updates": 0, "train/reward_mean": 0.0020176211837679148}
+{"step": 618000, "train/actor_loss": -0.04586623733242353, "train/critic_loss": 0.01926271989941597, "train/skipped_updates": 0, "train/reward_mean": 0.0027498125564306974}
+{"step": 624000, "train/actor_loss": -0.06086091697216034, "train/critic_loss": 0.011563505977392197, "train/skipped_updates": 0, "train/reward_mean": 0.001635839231312275}
+{"step": 630000, "train/actor_loss": -0.06088467097530762, "train/critic_loss": 0.03539559245109558, "train/skipped_updates": 0, "train/reward_mean": 0.0013042939826846123}
+{"step": 636000, "train/actor_loss": -0.06223346603413423, "train/critic_loss": 0.005315775983035564, "train/skipped_updates": 0, "train/reward_mean": 0.0016326637705788016}
+{"step": 642000, "train/actor_loss": 0.036148899079610906, "train/critic_loss": 0.026293456554412842, "train/skipped_updates": 0, "train/reward_mean": 0.005313171073794365}
+{"step": 648000, "train/actor_loss": -0.08198775723576546, "train/critic_loss": 0.024234427139163017, "train/skipped_updates": 0, "train/reward_mean": 0.002727129263803363}
+{"step": 654000, "train/actor_loss": -0.013747770028809706, "train/critic_loss": 0.005768527276813984, "train/skipped_updates": 0, "train/reward_mean": 0.0008679433958604932}
+{"step": 654000, "eval/returns": [0.0, 0.0, 3.788891077041626, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 1.2629636923472087, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.3788891077041626, "eval/agent_return_mean": 0.12629636923472087}
+{"step": 660000, "train/actor_loss": -0.02481841730574767, "train/critic_loss": 0.044773295521736145, "train/skipped_updates": 0, "train/reward_mean": 0.004264335613697767}
+{"step": 666000, "train/actor_loss": -0.09279480949044228, "train/critic_loss": 0.01648816652595997, "train/skipped_updates": 0, "train/reward_mean": 0.0023257362190634012}
+{"step": 672000, "train/actor_loss": -0.010159778719147047, "train/critic_loss": 0.005896402057260275, "train/skipped_updates": 0, "train/reward_mean": 0.0017594591481611133}
+{"step": 678000, "train/actor_loss": -0.02121828372279803, "train/critic_loss": 0.022132663056254387, "train/skipped_updates": 0, "train/reward_mean": 0.0011944443685933948}
+{"step": 684000, "train/actor_loss": -0.08856250997632742, "train/critic_loss": 0.02073514275252819, "train/skipped_updates": 0, "train/reward_mean": 0.0047470685094594955}
+{"step": 690000, "train/actor_loss": -0.038904207137723766, "train/critic_loss": 0.005448633339256048, "train/skipped_updates": 0, "train/reward_mean": 0.0011777777690440416}
+{"step": 696000, "train/actor_loss": 0.05128181787828604, "train/critic_loss": 0.004980696365237236, "train/skipped_updates": 0, "train/reward_mean": -0.0001623371208552271}
+{"step": 702000, "train/actor_loss": -0.03626071165005366, "train/critic_loss": 0.028614558279514313, "train/skipped_updates": 0, "train/reward_mean": 0.002269444754347205}
+{"step": 702000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.3333333333333333, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": -0.1, "eval/agent_return_mean": -0.03333333333333333}
+{"step": 708000, "train/actor_loss": -0.02497728665669759, "train/critic_loss": 0.011892386712133884, "train/skipped_updates": 0, "train/reward_mean": 0.00034256550134159625}
+{"step": 714000, "train/actor_loss": -0.03374129502723614, "train/critic_loss": 0.005426324903964996, "train/skipped_updates": 0, "train/reward_mean": 0.0009712796891108155}
+{"step": 720000, "train/actor_loss": -0.0014895237982273102, "train/critic_loss": 0.0013258698163554072, "train/skipped_updates": 0, "train/reward_mean": -0.00028611114248633385}
+{"step": 726000, "train/actor_loss": -0.017517017821470898, "train/critic_loss": 0.002620596205815673, "train/skipped_updates": 0, "train/reward_mean": -0.00022500001068692654}
+{"step": 732000, "train/actor_loss": -0.014030046140154203, "train/critic_loss": 0.002175813540816307, "train/skipped_updates": 0, "train/reward_mean": -1.3888889043300878e-05}
+{"step": 738000, "train/actor_loss": -0.05064303738375505, "train/critic_loss": 0.016205178573727608, "train/skipped_updates": 0, "train/reward_mean": 0.003652834566310048}
+{"step": 744000, "train/actor_loss": -0.0006852733592192332, "train/critic_loss": 0.009176000952720642, "train/skipped_updates": 0, "train/reward_mean": 0.002379047218710184}
+{"step": 750000, "train/actor_loss": -0.06412762900193532, "train/critic_loss": 0.004720956087112427, "train/skipped_updates": 0, "train/reward_mean": 0.0022502467036247253}
+{"step": 750000, "eval/returns": [54.111629486083984, 0.0, -1.0, 0.0, 0.0, -1.0000001192092896, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [18.03720982869466, 0.0, -0.3333333333333333, 0.0, 0.0, -0.3333333730697632, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 5.21116293668747, "eval/agent_return_mean": 1.7370543122291564}
+{"step": 756000, "train/actor_loss": -0.07585311060150464, "train/critic_loss": 0.005832971539348364, "train/skipped_updates": 0, "train/reward_mean": 0.00035217267577536404}
+{"step": 762000, "train/actor_loss": -0.04960399431486925, "train/critic_loss": 0.004592865239828825, "train/skipped_updates": 0, "train/reward_mean": -0.0010751317022368312}
+{"step": 768000, "train/actor_loss": -0.008406913839280605, "train/critic_loss": 0.00550852483138442, "train/skipped_updates": 0, "train/reward_mean": 0.0016511788126081228}
+{"step": 774000, "train/actor_loss": -0.022801143117249012, "train/critic_loss": 0.004472889471799135, "train/skipped_updates": 0, "train/reward_mean": 0.0013483300572261214}
+{"step": 780000, "train/actor_loss": 0.009028332307934761, "train/critic_loss": 0.001969173550605774, "train/skipped_updates": 0, "train/reward_mean": 0.0005499874241650105}
+{"step": 786000, "train/actor_loss": 0.034307247027754784, "train/critic_loss": 0.009630980901420116, "train/skipped_updates": 0, "train/reward_mean": 0.0013095771428197622}
+{"step": 792000, "train/actor_loss": -0.025112391759951908, "train/critic_loss": 0.0031230172608047724, "train/skipped_updates": 0, "train/reward_mean": 0.001269883243367076}
+{"step": 798000, "train/actor_loss": -0.05476518596212069, "train/critic_loss": 0.012327712029218674, "train/skipped_updates": 0, "train/reward_mean": 0.005747539456933737}
+{"step": 804000, "train/actor_loss": 0.012185751150051752, "train/critic_loss": 0.0020233707036823034, "train/skipped_updates": 0, "train/reward_mean": 8.480554242851213e-05}
+{"step": 804000, "eval/returns": [0.0, 8.239214897155762, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0], "eval/agent_returns": [0.0, 2.7464049657185874, 0.0, 0.0, 0.0, 0.0, 0.0, -0.3333333333333333, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.7239214897155761, "eval/agent_return_mean": 0.24130716323852539}
+{"step": 810000, "train/actor_loss": -0.03479083441197872, "train/critic_loss": 0.024554157629609108, "train/skipped_updates": 0, "train/reward_mean": 0.00379599304869771}
+{"step": 816000, "train/actor_loss": -0.0008107186295092106, "train/critic_loss": 0.0026568181347101927, "train/skipped_updates": 0, "train/reward_mean": 0.0017369053093716502}
+{"step": 822000, "train/actor_loss": 0.012862049043178558, "train/critic_loss": 0.0036599996965378523, "train/skipped_updates": 0, "train/reward_mean": 0.0003181884821970016}
+{"step": 828000, "train/actor_loss": -0.05574190399299065, "train/critic_loss": 0.0059749227948486805, "train/skipped_updates": 0, "train/reward_mean": 0.0011422429233789444}
+{"step": 834000, "train/actor_loss": -0.012484949082136154, "train/critic_loss": 0.018526358529925346, "train/skipped_updates": 0, "train/reward_mean": 0.001972620841115713}
+{"step": 840000, "train/actor_loss": -0.012551046791486442, "train/critic_loss": 0.005177463870495558, "train/skipped_updates": 0, "train/reward_mean": 0.0011134421220049262}
+{"step": 846000, "train/actor_loss": -0.03364189217487971, "train/critic_loss": 0.00044723015162162483, "train/skipped_updates": 0, "train/reward_mean": -8.611111115897074e-05}
+{"step": 852000, "train/actor_loss": -0.032655208526800074, "train/critic_loss": 0.012684416957199574, "train/skipped_updates": 0, "train/reward_mean": 0.002211653860285878}
+{"step": 852000, "eval/returns": [0.0, 0.0, 5.328592300415039, 0.0, 0.0, 10.526898384094238, 0.0, 0.0, 0.0, 8.465353012084961], "eval/agent_returns": [0.0, 0.0, 1.7761974334716797, 0.0, 0.0, 3.5089661280314126, 0.0, 0.0, 0.0, 2.821784337361654], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 2.4320843696594237, "eval/agent_return_mean": 0.8106947898864746}
+{"step": 858000, "train/actor_loss": -0.02590099722146988, "train/critic_loss": 0.001293407054618001, "train/skipped_updates": 0, "train/reward_mean": -0.0001638889079913497}
+{"step": 864000, "train/actor_loss": -0.0031550762554009757, "train/critic_loss": 0.0010848345700651407, "train/skipped_updates": 0, "train/reward_mean": 0.0006163351936265826}
+{"step": 870000, "train/actor_loss": -0.04442106125255426, "train/critic_loss": 0.045697569847106934, "train/skipped_updates": 0, "train/reward_mean": 0.0024638022296130657}
+{"step": 876000, "train/actor_loss": -0.11375912682463725, "train/critic_loss": 0.023082522675395012, "train/skipped_updates": 0, "train/reward_mean": 0.0024166665971279144}
+{"step": 882000, "train/actor_loss": -0.00661026065548261, "train/critic_loss": 0.007247779984027147, "train/skipped_updates": 0, "train/reward_mean": 0.0006805555894970894}
+{"step": 888000, "train/actor_loss": -0.014659723887840906, "train/critic_loss": 0.0025987590197473764, "train/skipped_updates": 0, "train/reward_mean": 0.0004638332757167518}
+{"step": 894000, "train/actor_loss": -0.034686313942074776, "train/critic_loss": 0.25496751070022583, "train/skipped_updates": 0, "train/reward_mean": 0.007245315704494715}
+{"step": 900000, "train/actor_loss": -0.07016714646791418, "train/critic_loss": 0.028647229075431824, "train/skipped_updates": 0, "train/reward_mean": 0.0035817590542137623}
+{"step": 900000, "eval/returns": [4.8740081787109375, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 24.0, 0.0], "eval/agent_returns": [1.6246693929036458, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 8.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 2.887400817871094, "eval/agent_return_mean": 0.9624669392903646}
+{"step": 906000, "train/actor_loss": -0.022138412420948345, "train/critic_loss": 0.005423109047114849, "train/skipped_updates": 0, "train/reward_mean": 0.0013845693320035934}
+{"step": 912000, "train/actor_loss": -0.023281932498017948, "train/critic_loss": 0.01519877277314663, "train/skipped_updates": 0, "train/reward_mean": 0.0013921534409746528}
+{"step": 918000, "train/actor_loss": -0.0396926694860061, "train/critic_loss": 0.004414939321577549, "train/skipped_updates": 0, "train/reward_mean": 0.002033069496974349}
+{"step": 924000, "train/actor_loss": -0.03782257375617822, "train/critic_loss": 0.0022966363467276096, "train/skipped_updates": 0, "train/reward_mean": 0.0009900430450215936}
+{"step": 930000, "train/actor_loss": -0.030624424417813618, "train/critic_loss": 0.00266721798107028, "train/skipped_updates": 0, "train/reward_mean": 0.000987489242106676}
+{"step": 936000, "train/actor_loss": -0.09932653357585271, "train/critic_loss": 0.006980253849178553, "train/skipped_updates": 0, "train/reward_mean": 0.0018309361767023802}
+{"step": 942000, "train/actor_loss": -0.08196947971979777, "train/critic_loss": 0.01881100982427597, "train/skipped_updates": 0, "train/reward_mean": 0.0021722635719925165}
+{"step": 948000, "train/actor_loss": -0.008365655628343424, "train/critic_loss": 0.0009061059099622071, "train/skipped_updates": 0, "train/reward_mean": -6.111110997153446e-05}
+{"step": 954000, "train/actor_loss": -0.057327150056759514, "train/critic_loss": 0.0072080898098647594, "train/skipped_updates": 0, "train/reward_mean": 0.0033957702107727528}
+{"step": 954000, "eval/returns": [0.0, 0.0, 0.0, 0.0, -3.000000476837158, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, -1.0000001589457195, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": -0.3000000476837158, "eval/agent_return_mean": -0.10000001589457194}
+{"step": 960000, "train/actor_loss": -0.04727550409734249, "train/critic_loss": 0.0052700587548315525, "train/skipped_updates": 0, "train/reward_mean": 0.0020210326183587313}
+{"step": 966000, "train/actor_loss": -0.10505777349074681, "train/critic_loss": 0.016572916880249977, "train/skipped_updates": 0, "train/reward_mean": 0.0035745659843087196}
+{"step": 972000, "train/actor_loss": -0.07404617530604203, "train/critic_loss": 0.005074892658740282, "train/skipped_updates": 0, "train/reward_mean": -0.0004160506941843778}
+{"step": 978000, "train/actor_loss": -0.04182325738171736, "train/critic_loss": 0.04169299453496933, "train/skipped_updates": 0, "train/reward_mean": 0.003767471294850111}
+{"step": 984000, "train/actor_loss": -0.05333477631211281, "train/critic_loss": 0.007191680371761322, "train/skipped_updates": 0, "train/reward_mean": 0.0016875701257959008}
+{"step": 990000, "train/actor_loss": -0.10934289172291756, "train/critic_loss": 0.004029804840683937, "train/skipped_updates": 0, "train/reward_mean": 0.002520234789699316}
+{"step": 996000, "train/actor_loss": -0.10724108914534251, "train/critic_loss": 0.00418566120788455, "train/skipped_updates": 0, "train/reward_mean": 0.0007239281549118459}
+{"step": 1002000, "train/actor_loss": -0.024134246166795492, "train/critic_loss": 0.006881504785269499, "train/skipped_updates": 0, "train/reward_mean": 0.0023797997273504734}
+{"step": 1002000, "eval/returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/agent_returns": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eval/episode_steps": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400], "eval/return_mean": 0.0, "eval/agent_return_mean": 0.0}

@@ -1,0 +1,11 @@
+{
+  "mode": "test",
+  "params": {
+    "task": 0,
+    "grid_sensor": 0
+  },
+  "run_id": 1,
+  "seed": 6001,
+  "checkpoint": "D:\\dev\\HIVEX\\hivex\\results_torchrl\\qmix\\OceanPlasticCollection\\train\\OceanPlasticCollection_task_0_grid_sensor_0_run_id_1_train",
+  "finished": "2026-11-04T06:47:17+00:00"
+}

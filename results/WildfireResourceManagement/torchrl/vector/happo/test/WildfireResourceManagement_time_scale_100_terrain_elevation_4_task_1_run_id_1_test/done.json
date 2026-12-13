@@ -1,0 +1,12 @@
+{
+  "mode": "test",
+  "params": {
+    "time_scale": 100,
+    "terrain_elevation": 4,
+    "task": 1
+  },
+  "run_id": 1,
+  "seed": 6001,
+  "checkpoint": "D:\\dev\\HIVEX\\hivex\\results_torchrl\\happo\\WildfireResourceManagement\\train\\WildfireResourceManagement_time_scale_100_terrain_elevation_4_task_1_run_id_1_train",
+  "finished": "2026-11-09T10:54:49+00:00"
+}

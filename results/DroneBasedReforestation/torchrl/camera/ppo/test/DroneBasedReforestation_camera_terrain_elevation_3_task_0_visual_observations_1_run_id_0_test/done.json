@@ -1,0 +1,12 @@
+{
+  "mode": "test",
+  "params": {
+    "terrain_elevation": 3,
+    "task": 0,
+    "visual_observations": 1
+  },
+  "run_id": 0,
+  "seed": 6000,
+  "checkpoint": "D:\\dev\\HIVEX\\hivex\\results_torchrl\\ppo\\DroneBasedReforestation_camera\\train\\DroneBasedReforestation_camera_terrain_elevation_3_task_0_visual_observations_1_run_id_0_train",
+  "finished": "2026-11-20T14:52:51+00:00"
+}

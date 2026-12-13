@@ -1,0 +1,12 @@
+{"step": 0, "test/checkpoint": "policy_best.pt"}
+{"step": 0, "test/episode_reward": 38.83721160888672, "test/agent_return": 12.94573720296224, "test/episode_steps": 600}
+{"step": 1, "test/episode_reward": 41.13419723510742, "test/agent_return": 13.71139907836914, "test/episode_steps": 600}
+{"step": 2, "test/episode_reward": 48.01145935058594, "test/agent_return": 16.003819783528645, "test/episode_steps": 600}
+{"step": 3, "test/episode_reward": 41.509647369384766, "test/agent_return": 13.836549123128256, "test/episode_steps": 600}
+{"step": 4, "test/episode_reward": 47.501861572265625, "test/agent_return": 15.833953857421875, "test/episode_steps": 600}
+{"step": 5, "test/episode_reward": 49.927188873291016, "test/agent_return": 16.642396291097004, "test/episode_steps": 600}
+{"step": 6, "test/episode_reward": 56.45954132080078, "test/agent_return": 18.819847106933594, "test/episode_steps": 600}
+{"step": 7, "test/episode_reward": 74.08355712890625, "test/agent_return": 24.69451904296875, "test/episode_steps": 600}
+{"step": 8, "test/episode_reward": 92.91793823242188, "test/agent_return": 30.972646077473957, "test/episode_steps": 600}
+{"step": 9, "test/episode_reward": 67.95275115966797, "test/agent_return": 22.650917053222656, "test/episode_steps": 600}
+{"step": 10, "test/episode_reward_mean": 55.83353538513184, "test/agent_return_mean": 18.61117846171061}

@@ -1,0 +1,11 @@
+{
+  "mode": "test",
+  "params": {
+    "pattern": 5,
+    "task": 2
+  },
+  "run_id": 1,
+  "seed": 6001,
+  "checkpoint": "D:\\dev\\HIVEX\\hivex\\results_torchrl\\ppo\\WindFarmControl\\train\\WindFarmControl_pattern_5_task_2_run_id_1_train",
+  "finished": "2026-11-05T01:39:28+00:00"
+}
