@@ -1,0 +1,13 @@
+run,task,agent_count,run_id,Environment/Cumulative Reward,Environment/Episode Length,OceanPlasticCollection/Border Exits,OceanPlasticCollection/Collected Per Vessel,OceanPlasticCollection/Collection Fraction,OceanPlasticCollection/Collisions,OceanPlasticCollection/Crash Rate,OceanPlasticCollection/Distance Travelled,OceanPlasticCollection/Episode Steps,OceanPlasticCollection/Mean Density,OceanPlasticCollection/Plastic Hits,test_episodes
+OceanPlasticCollection_agent_count_task_0_agent_count_1_run_id_0_test,0,1,0,890.518,390.836,0.0409836,896.533,0.328514,0,0.0409836,1029.19,1959.16,127.502,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_1_run_id_1_test,0,1,1,904.045,393.738,0.0163934,908.64,0.343026,0,0.0163934,1027.03,1973.67,124.578,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_1_run_id_2_test,0,1,2,937.647,394.692,0.0166667,941.581,0.336546,0,0.0166667,1041.25,1978.43,128.776,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_2_run_id_0_test,0,2,0,649.022,385.903,0.0489247,669.504,0.500828,0.0483871,0.0973118,968.019,1934.47,104.242,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_2_run_id_1_test,0,2,1,715.426,382.516,0.00806452,711.677,0.504052,0.0483871,0.0564516,959.03,1917.55,113.524,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_2_run_id_2_test,0,2,2,690.083,388.967,0.0416667,699.742,0.500564,0.0333333,0.075,940.07,1949.82,108.118,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_3_run_id_0_test,0,3,0,535.816,399,0.0546296,550.631,0.615826,0.0722222,0.126852,894.374,2000,96.6669,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_3_run_id_1_test,0,3,1,543.848,399,0.0611111,554.783,0.634511,0.0333333,0.0944444,924.6,2000,92.2228,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_3_run_id_2_test,0,3,2,589.506,399,0.0166667,595.302,0.630359,0.0185185,0.0351852,963.024,2000,98.2869,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_6_run_id_0_test,0,6,0,358,399,0.0173611,370.719,0.794582,0.0833333,0.100694,733.375,2000,80.1066,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_6_run_id_1_test,0,6,1,361.344,399,0.0347222,372.851,0.787922,0.0625,0.0972222,770.136,2000,77.3534,0,2
+OceanPlasticCollection_agent_count_task_0_agent_count_6_run_id_2_test,0,6,2,331.726,399,0.0601852,353.719,0.780681,0.0537037,0.113889,756.239,2000,73.9966,0,2

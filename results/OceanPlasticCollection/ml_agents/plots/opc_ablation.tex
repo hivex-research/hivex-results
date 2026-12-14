@@ -1,0 +1,13 @@
+\begin{tabular}{l r r r r}
+\toprule
+Variant & Return & Collected & Collisions & Border exits \\
+\midrule
+Full model & 590.1 $\pm$ 6.5 & 601.2 $\pm$ 4.6 & 0.04 $\pm$ 0.02 & 0.04 $\pm$ 0.02 \\
+Own reward only & 579.8 $\pm$ 18.9 & 596.3 $\pm$ 20.8 & 0.09 $\pm$ 0.02 & 0.02 $\pm$ 0.02 \\
+No neighbour observations & 315.9 $\pm$ 15.7 & 379.7 $\pm$ 14.2 & 0.59 $\pm$ 0.04 & 0.03 $\pm$ 0.02 \\
+No collision penalty & 540.7 $\pm$ 37.2 & 547.5 $\pm$ 34.1 & 0.00 $\pm$ 0.00 & 0.04 $\pm$ 0.03 \\
+\midrule
+IPPO (TorchRL, no grid) & 125.6 $\pm$ 26.5 & -- & -- & -- \\
+MAPPO (TorchRL, no grid) & 117.8 $\pm$ 2.0 & -- & -- & -- \\
+\bottomrule
+\end{tabular}

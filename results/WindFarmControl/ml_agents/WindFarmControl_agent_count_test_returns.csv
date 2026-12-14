@@ -1,0 +1,19 @@
+run,pattern,task,agent_count,run_id,Environment/Cumulative Reward,Environment/Episode Length,WindFarmControl/Farm Efficiency,WindFarmControl/Mean Turbine Power,WindFarmControl/Wake Loss,WindFarmControl/Yaw Misalignment (deg),test_episodes
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_12_run_id_0_test,8,0,12,0,79.3628,1998.25,0.829945,0.795893,0.107928,9.56791,3
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_12_run_id_1_test,8,0,12,1,79.7784,1998.25,0.840383,0.800761,0.100904,9.33791,3
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_12_run_id_2_test,8,0,12,2,79.9644,1998.25,0.847631,0.799021,0.108394,8.46986,3
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_16_run_id_0_test,8,0,16,0,75.8538,1998,0.807761,0.758551,0.139027,9.03273,1
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_16_run_id_1_test,8,0,16,1,77.2904,1998,0.811523,0.772916,0.138554,9.00128,1
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_16_run_id_2_test,8,0,16,2,79.7447,1998,0.827034,0.797461,0.125885,8.06399,1
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_1_run_id_0_test,8,0,1,0,89.8739,1998.94,0.948169,0.89874,0,7.80853,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_1_run_id_1_test,8,0,1,1,89.9211,1998.94,0.949289,0.899211,0,7.22268,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_1_run_id_2_test,8,0,1,2,89.5138,1998.94,0.941327,0.895139,0,8.92186,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_2_run_id_0_test,8,0,2,0,88.4645,1998.87,0.932234,0.884647,0.0109242,7.59509,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_2_run_id_1_test,8,0,2,1,88.636,1998.87,0.932781,0.886361,0.00749925,8.14838,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_2_run_id_2_test,8,0,2,2,88.8375,1998.87,0.936167,0.888377,0.00721662,7.82778,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_4_run_id_0_test,8,0,4,0,87.7474,1998.7,0.917493,0.877477,0.0271615,8.16893,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_4_run_id_1_test,8,0,4,1,86.1399,1998.7,0.908434,0.861404,0.0421458,7.71467,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_4_run_id_2_test,8,0,4,2,85.6076,1998.7,0.906853,0.856079,0.0404646,8.53934,5
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_8_run_id_0_test,8,0,8,0,82.713,1998.5,0.875846,0.827135,0.0659914,10.6995,3
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_8_run_id_1_test,8,0,8,1,84.6136,1998.5,0.886743,0.846141,0.0667312,7.99572,3
+WindFarmControl_agent_count_pattern_8_task_0_agent_count_8_run_id_2_test,8,0,8,2,83.0281,1998.5,0.870736,0.830288,0.0796453,8.39735,3

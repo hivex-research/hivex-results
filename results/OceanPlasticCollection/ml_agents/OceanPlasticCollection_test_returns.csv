@@ -1,0 +1,13 @@
+run,task,run_id,Environment/Cumulative Reward,Environment/Episode Length,OceanPlasticCollection/Border Exits,OceanPlasticCollection/Collected Per Vessel,OceanPlasticCollection/Collection Fraction,OceanPlasticCollection/Collisions,OceanPlasticCollection/Crash Rate,OceanPlasticCollection/Distance Travelled,OceanPlasticCollection/Episode Steps,OceanPlasticCollection/Group Success Rate,OceanPlasticCollection/Mean Density,OceanPlasticCollection/Min Group Spread,OceanPlasticCollection/Plastic Hits,test_episodes
+OceanPlasticCollection_task_0_run_id_0_test,0,0,594.513,399,0.00925926,603.086,0.637297,0.0518519,0.0611111,930.184,2000,,108.421,,0,2
+OceanPlasticCollection_task_0_run_id_1_test,0,1,594.823,399,0.0638889,605.689,0.64306,0.0166667,0.0805556,935.296,2000,,96.9682,,0,2
+OceanPlasticCollection_task_0_run_id_2_test,0,2,580.95,399,0.0592593,594.91,0.629957,0.0537037,0.112963,915.527,2000,,97.6865,,0,2
+OceanPlasticCollection_task_1_run_id_0_test,1,0,258.917,99,0.00833333,0,0,0.0333333,0.0416667,109.547,500,,270.739,,0,2
+OceanPlasticCollection_task_1_run_id_1_test,1,1,267.974,99,0.00208333,0,0,0.0208333,0.0229167,106.327,500,,273.723,,0,2
+OceanPlasticCollection_task_1_run_id_2_test,1,2,272.426,99,0.00416667,0,0,0.0125,0.0166667,104.872,500,,275.623,,0,2
+OceanPlasticCollection_task_2_run_id_0_test,2,0,215.795,27.6331,0.00116959,0,0,0,0.00116959,54.6082,143.16,0.996491,131.268,14.8428,0,2
+OceanPlasticCollection_task_2_run_id_1_test,2,1,215.586,26.2006,0.00113189,0,0,0.00565369,0.00678558,55.5029,135.993,0.988124,131.127,15.0624,0,2
+OceanPlasticCollection_task_2_run_id_2_test,2,2,214.266,26.218,0.00113766,0,0,0.0045352,0.00567286,54.0919,136.088,0.991479,133.411,14.9066,0,2
+OceanPlasticCollection_task_3_run_id_0_test,3,0,217.158,99,0.0166667,0,0,0.00833333,0.025,252.868,500,,76.8263,,35.5271,2
+OceanPlasticCollection_task_3_run_id_1_test,3,1,217.295,98.8827,0.0123971,0,0,0.0124486,0.0248457,268.719,499.407,,94.8903,,51.5343,2
+OceanPlasticCollection_task_3_run_id_2_test,3,2,216.003,98.858,0.0310185,0,0,0.00411523,0.0351337,266.483,499.284,,93.2383,,49.3462,2

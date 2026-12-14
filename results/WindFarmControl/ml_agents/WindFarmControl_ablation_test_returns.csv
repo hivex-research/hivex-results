@@ -1,0 +1,25 @@
+run,pattern,task,neighbour_observations,run_id,wake,Environment/Cumulative Reward,Environment/Episode Length,WindFarmControl/Damage,WindFarmControl/Farm Efficiency,WindFarmControl/Gust Exposure,WindFarmControl/Mean Turbine Power,WindFarmControl/Wake Loss,WindFarmControl/Yaw Misalignment (deg),test_episodes
+WindFarmControl_ablation_pattern_0_task_1_neighbour_observations_0_run_id_0_test,0,1,0,0,,80.715,1998.5,0.00834482,0.850906,0.3,0.815499,-0.0106305,24.5172,3
+WindFarmControl_ablation_pattern_0_task_1_neighbour_observations_0_run_id_1_test,0,1,0,1,,81.9423,1998.5,0.00654505,0.857894,0.3,0.825973,-0.00291204,26.6335,3
+WindFarmControl_ablation_pattern_0_task_1_neighbour_observations_0_run_id_2_test,0,1,0,2,,82.2233,1998.5,0.00693622,0.863789,0.3,0.829176,-0.00464947,24.7259,3
+WindFarmControl_ablation_pattern_1_task_0_neighbour_observations_0_run_id_0_test,1,0,0,0,,78.4383,1998.58,,0.838511,,0.784388,0.0946894,13.7665,4
+WindFarmControl_ablation_pattern_1_task_0_neighbour_observations_0_run_id_1_test,1,0,0,1,,80.3509,1998.5,,0.842326,,0.803514,0.086204,13.6446,3
+WindFarmControl_ablation_pattern_1_task_0_neighbour_observations_0_run_id_2_test,1,0,0,2,,80.9438,1998.5,,0.856328,,0.809448,0.0896389,12.196,3
+WindFarmControl_ablation_pattern_1_task_0_wake_0_run_id_0_test,1,0,,0,0,87.7423,1998.5,,0.923791,,0.877427,,13.4073,3
+WindFarmControl_ablation_pattern_1_task_0_wake_0_run_id_1_test,1,0,,1,0,89.4219,1998.5,,0.944763,,0.894229,,7.98627,3
+WindFarmControl_ablation_pattern_1_task_0_wake_0_run_id_2_test,1,0,,2,0,89.182,1998.5,,0.941547,,0.891828,,9.32919,3
+WindFarmControl_ablation_pattern_1_task_2_wake_0_run_id_0_test,1,2,,0,0,89.1843,1998.5,,0.938982,,0.891847,,9.50691,3
+WindFarmControl_ablation_pattern_1_task_2_wake_0_run_id_1_test,1,2,,1,0,91.3654,1998.5,,0.952738,,0.913661,,7.5429,3
+WindFarmControl_ablation_pattern_1_task_2_wake_0_run_id_2_test,1,2,,2,0,89.4366,1998.5,,0.944234,,0.894375,,7.9833,3
+WindFarmControl_ablation_pattern_2_task_0_neighbour_observations_0_run_id_0_test,2,0,0,0,,64.7087,1998.5,,0.695588,,0.647093,0.185701,22.9181,3
+WindFarmControl_ablation_pattern_2_task_0_neighbour_observations_0_run_id_1_test,2,0,0,1,,65.0018,1998.5,,0.686644,,0.650027,0.239934,15.7629,3
+WindFarmControl_ablation_pattern_2_task_0_neighbour_observations_0_run_id_2_test,2,0,0,2,,64.3427,1998.58,,0.678349,,0.643429,0.176989,26.5453,4
+WindFarmControl_ablation_pattern_2_task_0_wake_0_run_id_0_test,2,0,,0,0,89.1517,1998.5,,0.94421,,0.891523,,10.1814,3
+WindFarmControl_ablation_pattern_2_task_0_wake_0_run_id_1_test,2,0,,1,0,87.531,1998.5,,0.932153,,0.875316,,11.0347,3
+WindFarmControl_ablation_pattern_2_task_0_wake_0_run_id_2_test,2,0,,2,0,87.9504,1998.58,,0.927373,,0.879506,,13.3136,4
+WindFarmControl_ablation_pattern_2_task_1_neighbour_observations_0_run_id_0_test,2,1,0,0,,72.8836,1998.58,0.00357934,0.752975,0.3,0.732418,0.0362804,28.989,4
+WindFarmControl_ablation_pattern_2_task_1_neighbour_observations_0_run_id_1_test,2,1,0,1,,71.7207,1998.5,0.00160109,0.74811,0.3,0.718812,0.0581875,24.3402,3
+WindFarmControl_ablation_pattern_2_task_1_neighbour_observations_0_run_id_2_test,2,1,0,2,,69.4631,1998.5,0.00257076,0.725179,0.3,0.697206,0.0567185,23.7057,3
+WindFarmControl_ablation_pattern_2_task_2_wake_0_run_id_0_test,2,2,,0,0,89.4241,1998.5,,0.934206,,0.894245,,9.85886,3
+WindFarmControl_ablation_pattern_2_task_2_wake_0_run_id_1_test,2,2,,1,0,89.6699,1998.5,,0.939162,,0.896703,,9.38327,3
+WindFarmControl_ablation_pattern_2_task_2_wake_0_run_id_2_test,2,2,,2,0,88.1345,1998.5,,0.936363,,0.88135,,9.88166,3
