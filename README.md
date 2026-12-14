@@ -55,7 +55,7 @@ The checkpoints are too large for this repository and are shared as one archive 
 - `ml_agents_<Experiment>_checkpoints.zip`: `Agent.onnx` (the exported policy), `Agent/checkpoint.pt` (the trainer state) and `configuration.yaml` of every training run.
 - `torchrl_<Experiment>_<algorithm>_checkpoints.zip`: `policy.pt` (final) and `policy_best.pt` (best evaluation return) of every training run.
 
-Download links follow.
+All archives are in the Hugging Face dataset [hivex-research/hivex-checkpoints](https://huggingface.co/datasets/hivex-research/hivex-checkpoints), with a manifest of the runs and files per archive.
 
 ## Reproducing the figures and tables
 
