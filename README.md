@@ -48,6 +48,8 @@ The ML-Agents experiments of an environment are `<Environment>` (the task by lev
 
 The TorchRL learning-curve figures show the evaluation return of the three training seeds during training (thin lines), their mean (thick line) and the test return of every seed's best checkpoint (hollow markers).
 
+The plots under `results/AerialWildfireSuppression/llm_mediated_guidance/` belong to the LLM-mediated guidance study, a separate publication.
+
 ## Checkpoints
 
 The checkpoints are too large for this repository and are shared as one archive per experiment:
@@ -60,15 +62,3 @@ All archives are in the Hugging Face repository [hivex-research/hivex-checkpoint
 ## Reproducing the figures and tables
 
 In the hivex repository: `tools/<env>/extract_scalars.py` dumps the TensorBoard scalars of the ML-Agents runs to a CSV and `tools/<env>/make_figures.py` draws the figures and writes the LaTeX tables from it; `tools/torchrl_tables.py` writes the TorchRL tables from the test logs; `tools/mlagents_results_export.py` and `tools/torchrl_results_export.py` produce the folders above.
-
-## Archive: ICLR 2025 workshop version
-
-`archive/iclr2025_workshop/` holds the result plots of the earlier version of the paper (ICLR 2025 Workshop on Tackling Climate Change with Machine Learning), trained on the 2024 versions of the environments. Its checkpoints and run logs are on Google Drive:
-
-- Wind Farm Control: [Results](https://drive.google.com/drive/folders/1PtSoEQP938Flp71MLC6nUyeVN2ERckWq?usp=drive_link)
-- Wildfire Resource Management: [Results](https://drive.google.com/drive/folders/1WHpKUqgS2fiOE_th8D5A3-0HKl2jun7D?usp=drive_link)
-- Drone-Based Reforestation: [Results](https://drive.google.com/drive/folders/1EjgTa2SCqpCBcmgLkscflcvX8X8U4FV7?usp=drive_link)
-- Ocean Plastic Collection: [Results](https://drive.google.com/drive/folders/1Okbds515W5JEo3ZXdMmJjJJyLsoUo_ZE?usp=drive_link)
-- Aerial Wildfire Suppression: [Results](https://drive.google.com/drive/folders/1ZmBOROxylijbZxLcKppMy4y75BK45e2a?usp=drive_link)
-
-The `tools/huggingface/` scripts and the dummy folders in the archive belong to that version's leaderboard submissions. The HIVEX leaderboard is offline while the environments are reworked and returns with the next release. The plots under `results/AerialWildfireSuppression/llm_mediated_guidance/` belong to the LLM-mediated guidance study, a separate publication.
